@@ -23,6 +23,7 @@ import brandMoment9Config from './brandMoment9';
 import cardRender1Config from './cardRender1';
 import cardRender2Config from './cardRender2';
 import cardRender3Config from './cardRender3';
+import cleoLionsArkShot1Config from './cleoLionsArkShot1';
 import cleoTaalmonumentShot2Config from './cleoTaalmonumentShot2';
 import debt1Config from './debt1';
 import debt2Config from './debt2';
@@ -131,6 +132,7 @@ export const configs = {
   cardRender1: cardRender1Config,
   cardRender2: cardRender2Config,
   cardRender3: cardRender3Config,
+  cleoLionsArkShot1: cleoLionsArkShot1Config,
   cleoTaalmonumentShot2: cleoTaalmonumentShot2Config,
   debt1: debt1Config,
   debt2: debt2Config,
