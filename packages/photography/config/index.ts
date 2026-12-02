@@ -6,7 +6,6 @@ import brandMoment10Config from './brandMoment10';
 import brandMoment11Config from './brandMoment11';
 import brandMoment12Config from './brandMoment12';
 import brandMoment13Config from './brandMoment13';
-import brandMoment13ForestConfig from './brandMoment13Forest';
 import brandMoment14Config from './brandMoment14';
 import brandMoment15Config from './brandMoment15';
 import brandMoment16Config from './brandMoment16';
@@ -81,7 +80,6 @@ import negative7Config from './negative7';
 import negative8Config from './negative8';
 import niftGiftBgConfig from './niftGiftBg';
 import outdoorGrocery1Config from './outdoorGrocery1';
-import partnerForest1Config from './partnerForest1';
 import placeholderConfig from './placeholder';
 import positive1Config from './positive1';
 import positive10Config from './positive10';
@@ -114,7 +112,6 @@ export const configs = {
   brandMoment11: brandMoment11Config,
   brandMoment12: brandMoment12Config,
   brandMoment13: brandMoment13Config,
-  brandMoment13Forest: brandMoment13ForestConfig,
   brandMoment14: brandMoment14Config,
   brandMoment15: brandMoment15Config,
   brandMoment16: brandMoment16Config,
@@ -189,7 +186,6 @@ export const configs = {
   negative8: negative8Config,
   niftGiftBg: niftGiftBgConfig,
   outdoorGrocery1: outdoorGrocery1Config,
-  partnerForest1: partnerForest1Config,
   placeholder: placeholderConfig,
   positive1: positive1Config,
   positive10: positive10Config,
